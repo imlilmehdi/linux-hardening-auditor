@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linux-hardening-auditor"
+version = "1.0.0"
+description = "Dependency-free, read-only Linux hardening auditor for hosts and offline snapshots, with scored JSON/HTML reports and baseline drift detection."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/imlilmehdi/linux-hardening-auditor"
+Author = "https://mahditorkamanpari.ir"
